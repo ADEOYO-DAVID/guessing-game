@@ -4,7 +4,7 @@
 const socket = io(
   window.location.hostname === "localhost"
     ? "http://localhost:5000"
-    : "https://your-app-name.onrender.com" // replace later when deployed
+    : "https://guessing-game-5epp.onrender.com/" // replace later when deployed
 );
 
 let username = "";
