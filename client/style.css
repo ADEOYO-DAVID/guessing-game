@@ -1,0 +1,13 @@
+
+body {
+    font-family: Arial;
+    padding: 20px;
+  }
+  
+  #messages {
+    border: 1px solid #000;
+    height: 200px;
+    overflow-y: scroll;
+    margin-top: 10px;
+    padding: 10px;
+  }
